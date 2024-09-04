@@ -1,4 +1,6 @@
-problemes 
+## Semaine 2
+
+problèmes à se connecter 
 
 * host typo : verifier qu'il n'y a pas de faute d'orthographe
 * name required : cliquer general, rentrer un nom
